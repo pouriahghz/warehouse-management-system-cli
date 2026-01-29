@@ -1,0 +1,3 @@
+# name|price|stock
+apple|2000|28
+banana|800|25

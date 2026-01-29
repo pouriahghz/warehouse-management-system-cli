@@ -1,0 +1,2 @@
+# username|password|balance
+poori|1234|1000

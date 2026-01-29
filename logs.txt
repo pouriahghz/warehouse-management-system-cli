@@ -1,0 +1,39 @@
+time | actor | operation | status | details
+2026-01-28 22:37:43 | poori | signup | OK | balance=5000
+2026-01-28 22:37:57 | poori | login | OK | role=user
+2026-01-28 22:38:11 | poori | help | OK | cmd=show
+2026-01-28 22:38:18 | poori | show | OK | all
+2026-01-28 22:38:28 | poori | help | OK | cmd=buy
+2026-01-28 22:41:04 | poori | command | FAIL | کالا یافت نشد.
+2026-01-28 22:47:15 | guest | auth | FAIL | کاربر یافت نشد.
+2026-01-28 22:48:31 | guest | auth | FAIL | رمز عبور مدیر اشتباه است.
+2026-01-28 22:48:38 | admin | login | OK | role=admin
+2026-01-28 22:48:45 | admin | help | OK | cmd=show
+2026-01-28 22:48:49 | admin | show | OK | all
+2026-01-28 22:48:56 | admin | command | FAIL | کالا یافت نشد.
+2026-01-28 22:51:21 | admin | add | OK | apple price=1500 stock=30
+2026-01-28 22:51:30 | admin | add | OK | banana price=800 stock=10
+2026-01-28 22:51:40 | admin | show | OK | all
+2026-01-28 22:51:49 | admin | stock | OK | banana 10->25
+2026-01-28 22:52:08 | admin | price | OK | apple 1500->2000
+2026-01-28 22:52:14 | admin | show | OK | all
+2026-01-28 22:53:02 | guest | auth | FAIL | این نام کاربری قبلاً وجود دارد.
+2026-01-28 22:53:14 | poori | login | OK | role=user
+2026-01-28 22:53:30 | poori | balance | OK | balance=5000
+2026-01-28 22:54:05 | poori | buy | OK | apple x2 cost=4000
+2026-01-28 22:54:14 | poori | show | OK | item=apple
+2026-01-28 22:54:26 | poori | balance | OK | balance=1000
+2026-01-28 23:14:02 | admin | login | OK | role=admin
+2026-01-28 23:14:07 | admin | help | OK | list
+2026-01-28 23:14:24 | admin | help | OK | cmd=addbulk
+2026-01-28 23:14:43 | admin | exit | OK | 
+2026-01-28 23:28:23 | poori | login | OK | role=user
+2026-01-28 23:28:28 | poori | help | OK | list
+2026-01-28 23:28:34 | poori | balance | OK | balance=1000
+2026-01-28 23:28:40 | poori | show | OK | all
+2026-01-28 23:29:01 | poori | command | FAIL | فرمت: buy ITEM NUM
+2026-01-28 23:29:09 | poori | command | FAIL | موجودی کیف پول کافی نیست.
+2026-01-28 23:29:15 | poori | exit | OK | 
+2026-01-28 23:31:03 | admin | login | OK | role=admin
+2026-01-28 23:31:06 | admin | help | OK | list
+2026-01-28 23:31:11 | admin | users | OK | list
